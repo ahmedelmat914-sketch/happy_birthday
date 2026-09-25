@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ms. Asala 🎂</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Segoe UI", Arial, sans-serif;
+            background: linear-gradient(135deg, #ffe4ec, #f8d9ff, #dff5ff);
+            min-height: 100vh;
+            color: #5a4050;
+            overflow-x: hidden;
+        }
+
+        /* الخلفية */
+        .background-hearts span {
+            position: fixed;
+            font-size: 25px;
+            animation: float 7s linear infinite;
+            opacity: 0.5;
+            z-index: 0;
+        }
+
+        .background-hearts span:nth-child(1) { left: 5%; animation-delay: 0s; }
+        .background-hearts span:nth-child(2) { left: 20%; animation-delay: 2s; }
+        .background-hearts span:nth-child(3) { left: 40%; animation-delay: 4s; }
+        .background-hearts span:nth-child(4) { left: 65%; animation-delay: 1s; }
+        .background-hearts span:nth-child(5) { left: 85%; animation-delay: 3s; }
+
+        @keyframes float {
+            from {
+                transform: translateY(110vh) rotate(0deg);
+            }
+            to {
+                transform: translateY(-20vh) rotate(360deg);
+            }
+        }
+
+        /* الصفحة الرئيسية */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .card {
+            width: 100%;
+            max-width: 850px;
+            padding: 50px 30px;
+            background: rgba(255,255,255,0.72);
+            backdrop-filter: blur(12px);
+            border-radius: 35px;
+            box-shadow: 0 20px 60px rgba(130, 80, 120, 0.2);
+            border: 2px solid rgba(255,255,255,0.8);
+        }
+
+        .cake {
+            font-size: 75px;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-12px); }
+        }
+
+        .small-title {
+            font-size: 20px;
+            color: #b05c89;
+            margin-top: 10px;
+        }
+
+        h1 {
+            font-size: clamp(40px, 8vw, 75px);
+            margin: 10px 0;
+            color: #a64d7d;
+            text-shadow: 2px 3px 10px rgba(160, 70, 120, 0.15);
+        }
+
+        .age {
+            font-size: 28px;
+            color: #76516c;
+            margin-bottom: 25px;
+        }
+
+        .message {
+            max-width: 700px;
+            margin: auto;
+            line-height: 2;
+            font-size: 18px;
+        }
+
+        .message strong {
+            color: #a64d7d;
+        }
+
+        /* الزر */
+        .surprise-btn {
+            margin-top: 30px;
+            padding: 15px 35px;
+            border: none;
+            border-radius: 50px;
+            background: linear-gradient(135deg, #e889ad, #b978d4);
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(180, 90, 150, 0.3);
+            transition: 0.3s;
+        }
+
+        .surprise-btn:hover {
+            transform: translateY(-4px) scale(1.03);
+            box-shadow: 0 15px 30px rgba(180, 90, 150, 0.4);
+        }
+
+        /* المفاجأة */
+        #surprise {
+            display: none;
+            margin-top: 30px;
+            padding: 25px;
+            border-radius: 25px;
+            background: rgba(255,255,255,0.8);
+            animation: appear 1s ease;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        #surprise h2 {
+            color: #a64d7d;
+            margin-bottom: 15px;
+        }
+
+        /* معرض الصور */
+        .gallery-section {
+            padding: 70px 20px;
+            text-align: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .section-title {
+            font-size: 38px;
+            color: #a64d7d;
+            margin-bottom: 30px;
+        }
+
+        .gallery {
+            max-width: 950px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .photo {
+            height: 250px;
+            border-radius: 25px;
+            background: linear-gradient(135deg, #ffd8e6, #ead7ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 22px;
+            color: #9a6683;
+            box-shadow: 0 10px 30px rgba(100,60,100,0.12);
+            overflow: hidden;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* شريط النهاية */
+        footer {
+            text-align: center;
+            padding: 35px 20px;
+            color: #79586b;
+            position: relative;
+            z-index: 2;
+        }
+
+        footer strong {
+            color: #a64d7d;
+        }
+
+        /* الكونفيتي */
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            top: -20px;
+            z-index: 999;
+            animation: fall 4s linear forwards;
+        }
+
+        @keyframes fall {
+            to {
+                transform: translateY(110vh) rotate(720deg);
+                opacity: 0;
+            }
+        }
+
+        /* الموبايل */
+        @media (max-width: 600px) {
+            .card {
+                padding: 35px 20px;
+            }
+
+            .cake {
+                font-size: 60px;
+            }
+
+            .message {
+                font-size: 16px;
+            }
+
+            .section-title {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- قلوب متحركة في الخلفية -->
+    <div class="background-hearts">
+        <span>💗</span>
+        <span>💖</span>
+        <span>✨</span>
+        <span>💕</span>
+        <span>🌸</span>
+    </div>
+
+    <!-- الصفحة الرئيسية -->
+    <section class="hero">
+
+        <div class="card">
+
+            <div class="cake">🎂</div>
+
+            <div class="small-title">
+                A little birthday surprise for...
+            </div>
+
+            <h1>Ms. Asala</h1>
+
+            <div class="age">
+                ✨ Happy 23rd Birthday ✨
+            </div>
+
+            <div class="message">
+
+                <p>
+                    كل سنة وحضرتك طيبة يا <strong>Ms. Asala</strong> ❤️
+                </p>
+
+                <br>
+
+                <p>
+                    حبيت في يوم مميز زي ده أقول لحضرتك كلمة من قلبي،
+                    وأشكرك على كل حاجة جميلة عملتيها معايا.
+                </p>
+
+                <p>
+                    حضرتك مش مجرد معلمة بالنسبالي،
+                    لكن كنتِ دايمًا إنسانة داعمة ومشجعة،
+                    ووجودك وتشجيعك كان ليهم فرق كبير عندي.
+                </p>
+
+                <p>
+                    يمكن الكلام مش هيقدر يوصف كل اللي جوايا،
+                    لكن أتمنى تعرفي إن فضلك ومواقفك الجميلة
+                    عمرها ما هتتنسي.
+                </p>
+
+                <br>
+
+                <p>
+                    أتمنى السنة الجديدة من عمرك تكون مليانة
+                    فرحة ونجاح وراحة بال،
+                    وتحققي فيها كل حاجة نفسك فيها. 🌸
+                </p>
+
+                <p>
+                    <strong>
+                        كل سنة وحضرتك بخير،
+                        وربنا يجازيكي عني كل خير. ❤️
+                    </strong>
+                </p>
+
+                <br>
+
+                <p>
+                    — طالبك: أحمد محمد بركات
+                </p>
+
+            </div>
+
+            <button class="surprise-btn" onclick="showSurprise()">
+                🎁 اضغطي هنا للمفاجأة
+            </button>
+
+            <div id="surprise">
+                <h2>💖 Surprise! 💖</h2>
+
+                <p>
+                    أتمنى لما تشوفي الصفحة دي تبتسمي،
+                    لأن أجمل هدية ممكن أقدمها لحضرتك
+                    هي كلمة شكر من القلب. 🌷
+                </p>
+
+                <br>
+
+                <p>
+                    <strong>
+                        Happy Birthday, Ms. Asala! 🎂✨
+                    </strong>
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- معرض الصور -->
+    <section class="gallery-section">
+
+        <h2 class="section-title">
+            📸 Beautiful Memories
+        </h2>
+
+        <div class="gallery">
+
+            <!-- ضع صورك مكان هذه العناصر -->
+            <div class="photo">
+                🌸 Photo 1
+            </div>
+
+            <div class="photo">
+                💕 Photo 2
+            </div>
+
+            <div class="photo">
+                ✨ Photo 3
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+        Made with ❤️ especially for
+        <strong>Ms. Asala</strong>
+        <br>
+        © 2026 — Ahmed
+    </footer>
+
+
+    <script>
+
+        /* إظهار المفاجأة */
+        function showSurprise() {
+
+            const surprise = document.getElementById("surprise");
+
+            surprise.style.display = "block";
+
+            createConfetti();
+
+            document.querySelector(".surprise-btn").innerText =
+                "💖 المفاجأة ظهرت!";
+
+        }
+
+
+        /* إنشاء الكونفيتي */
+        function createConfetti() {
+
+            const symbols = ["🎉", "✨", "💖", "🌸", "🎈", "💕"];
+
+            for (let i = 0; i < 70; i++) {
+
+                const confetti = document.createElement("div");
+
+                confetti.className = "confetti";
+
+                confetti.innerText =
+                    symbols[Math.floor(Math.random() * symbols.length)];
+
+                confetti.style.left =
+                    Math.random() * 100 + "vw";
+
+                confetti.style.fontSize =
+                    (12 + Math.random() * 20) + "px";
+
+                confetti.style.animationDuration =
+                    (2 + Math.random() * 3) + "s";
+
+                document.body.appendChild(confetti);
+
+                setTimeout(() => {
+                    confetti.remove();
+                }, 5000);
+            }
+        }
+
+    </script>
+
+</body>
+</html>
