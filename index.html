@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="بحث مدرسي عن دور المبرمج في عصر الذكاء الاصطناعي التوليدي ومشكلة الهلوسة وطرق التحقق من المخرجات.">
+  <title>دور المبرمج في عصر الذكاء الاصطناعي التوليدي | Research</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-top">
+      <span class="badge" data-ar="بحث مدرسي • مادة البرمجة" data-en="School Research • Programming">بحث مدرسي • مادة البرمجة</span>
+      <button id="languageToggle" class="lang-btn" type="button" aria-label="Switch language">English</button>
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow" data-ar="مشروع بحثي" data-en="RESEARCH PROJECT">مشروع بحثي</p>
+      <h1 data-ar="دور المبرمج في عصر الذكاء الاصطناعي التوليدي (GenAI)" data-en="The Programmer’s Role in the Era of Generative AI (GenAI)">دور المبرمج في عصر الذكاء الاصطناعي التوليدي (GenAI)</h1>
+      <p class="subtitle" data-ar="مشكلة الهلوسة وطرق فحص المخرجات والتحقق منها" data-en="Hallucinations and Methods for Checking and Verifying AI Outputs">مشكلة الهلوسة وطرق فحص المخرجات والتحقق منها</p>
+      <a class="hero-link" href="#intro" data-ar="ابدأ قراءة البحث ↓" data-en="Start Reading ↓">ابدأ قراءة البحث ↓</a>
+    </div>
+  </header>
+
+  <nav class="main-nav" aria-label="Main navigation">
+    <a href="#home" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+    <a href="#intro" data-ar="المقدمة" data-en="Introduction">المقدمة</a>
+    <a href="#role" data-ar="دور المبرمج" data-en="Programmer’s Role">دور المبرمج</a>
+    <a href="#hallucination" data-ar="الهلوسة" data-en="Hallucinations">الهلوسة</a>
+    <a href="#verification" data-ar="التحقق" data-en="Verification">التحقق</a>
+    <a href="#case-study" data-ar="مثال تطبيقي" data-en="Case Study">مثال تطبيقي</a>
+    <a href="#ethics" data-ar="الاستخدام المسؤول" data-en="Responsible Use">الاستخدام المسؤول</a>
+    <a href="#conclusion" data-ar="الخاتمة" data-en="Conclusion">الخاتمة</a>
+    <a href="#references" data-ar="المصادر" data-en="References">المصادر</a>
+  </nav>
+
+  <main class="container">
+    <section class="student-card" id="home">
+      <div class="section-heading">
+        <span class="section-number">01</span>
+        <div>
+          <p class="eyebrow" data-ar="إعداد الطالب" data-en="PREPARED BY">إعداد الطالب</p>
+          <h2 data-ar="بيانات الطالب" data-en="Student Information">بيانات الطالب</h2>
+        </div>
+      </div>
+      <div class="student-grid">
+        <div class="student-item"><span data-ar="اسم الطالب" data-en="Student Name">اسم الطالب</span><strong>أحمد محمد بركات أحمد</strong></div>
+        <div class="student-item"><span data-ar="الصف الدراسي" data-en="Grade">الصف الدراسي</span><strong data-ar="الصف الثاني الثانوي – نظام البكالوريا" data-en="Second Year of Secondary School – Baccalaureate System">الصف الثاني الثانوي – نظام البكالوريا</strong></div>
+        <div class="student-item"><span data-ar="المادة" data-en="Subject">المادة</span><strong data-ar="البرمجة" data-en="Programming">البرمجة</strong></div>
+        <div class="student-item"><span data-ar="موضوع البحث" data-en="Research Topic">موضوع البحث</span><strong data-ar="الذكاء الاصطناعي التوليدي والتحقق من مخرجاته" data-en="Generative AI and Output Verification">الذكاء الاصطناعي التوليدي والتحقق من مخرجاته</strong></div>
+      </div>
+      <div class="notice" data-ar="تنبيه: يعرض هذا البحث الذكاء الاصطناعي بوصفه أداة مساعدة، ويؤكد ضرورة مراجعة المعلومات والأكواد قبل استخدامها." data-en="Note: This research treats AI as an assisting tool and emphasizes reviewing information and code before use.">تنبيه: يعرض هذا البحث الذكاء الاصطناعي بوصفه أداة مساعدة، ويؤكد ضرورة مراجعة المعلومات والأكواد قبل استخدامها.</div>
+    </section>
+
+    <section id="intro">
+      <div class="section-heading"><span class="section-number">02</span><div><p class="eyebrow" data-ar="الفصل الأول" data-en="CHAPTER ONE">الفصل الأول</p><h2 data-ar="مقدمة عن الذكاء الاصطناعي التوليدي" data-en="Introduction to Generative Artificial Intelligence">مقدمة عن الذكاء الاصطناعي التوليدي</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <h3>المقدمة</h3>
+        <p>يشهد العالم تطورًا متسارعًا في التكنولوجيا، وأصبحت تقنيات الذكاء الاصطناعي من الأدوات المؤثرة في التعليم والطب والصناعة والاتصالات والبرمجة. ومن أبرز هذه التطورات الذكاء الاصطناعي التوليدي (Generative Artificial Intelligence)، المعروف اختصارًا باسم (GenAI). تستطيع هذه التقنية إنشاء محتوى جديد، مثل النصوص والصور والأصوات ومقاطع الفيديو والأكواد البرمجية، استجابةً للتعليمات التي يقدمها المستخدم.</p>
+        <p>أدى انتشار هذه التقنية إلى ظهور طرق جديدة لإنجاز المهام. يستطيع المبرمج الاستعانة بها لاقتراح أجزاء من الأكواد، وشرح بعض الأخطاء، وتوليد أفكار أولية للتطبيقات. ومع ذلك، فإن سرعة إنتاج الإجابة لا تعني بالضرورة صحتها. فقد ينتج النظام معلومة غير دقيقة أو مرجعًا غير موجود أو كودًا لا يعمل، مع عرض النتيجة بلغة منظمة ومقنعة.</p>
+        <p>تُعرف إحدى هذه المشكلات باسم هلوسة الذكاء الاصطناعي (AI Hallucination). وتكمن أهميتها في أن المستخدم قد يثق في الإجابة بسبب أسلوبها، من دون فحص الأدلة التي تستند إليها. لذلك يركز هذا البحث على دور المبرمج في مراجعة المخرجات والتحقق منها، وعلى الأساليب التي تساعد على تقليل الاعتماد على المعلومات الخاطئة.</p>
+        <h3>مفهوم الذكاء الاصطناعي التوليدي</h3>
+        <p>الذكاء الاصطناعي التوليدي هو مجال من مجالات الذكاء الاصطناعي يهتم بإنشاء محتوى جديد اعتمادًا على الأنماط والعلاقات التي تتعلمها النماذج من بيانات التدريب. ومن أمثلته إنشاء النصوص والتقارير، وتوليد الصور، وتحويل النص إلى صوت، وإنشاء مقاطع مرئية، واقتراح الأكواد البرمجية. ومن التقنيات المستخدمة فيه نماذج اللغة الكبيرة (Large Language Models – LLMs)، التي تتعامل مع اللغة وتولد النصوص اعتمادًا على السياق والأنماط التي تعلمتها.</p>
+        <p>من المهم فهم أن النموذج اللغوي لا يعمل بالطريقة نفسها التي يفكر بها الإنسان، وأن إنتاج جملة سليمة لغويًا لا يثبت أن مضمونها صحيح. لذلك ينبغي التمييز بين جودة الصياغة ودقة المعلومة، وبين القدرة على إنشاء محتوى وبين القدرة على إثبات صحته.</p>
+        <h3>أهمية التقنية في الحياة الحديثة</h3>
+        <p>تظهر أهمية الذكاء الاصطناعي التوليدي في التعليم، حيث يمكن أن يساعد في شرح المفاهيم وتقديم أمثلة؛ وفي البرمجة، حيث يقترح حلولًا أولية ويساعد في فهم الأخطاء؛ وفي التصميم، حيث يولد أفكارًا بصرية؛ وفي البحث، حيث يساعد على تنظيم النصوص وتلخيصها. كما تستخدم بعض المؤسسات الأنظمة التوليدية في إعداد مسودات المحتوى وخدمة العملاء. لكن الاستفادة من هذه التطبيقات تتطلب اختيار الأداة المناسبة، وفهم حدودها، والتحقق من نتائجها قبل نشرها أو الاعتماد عليها.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <h3>Introduction</h3>
+        <p>The world is experiencing rapid technological development, and artificial intelligence has become influential in education, medicine, industry, communication, and software development. One important development is Generative Artificial Intelligence, commonly abbreviated as GenAI. These systems can create new content—such as text, images, audio, video, and computer code—in response to instructions supplied by a user.</p>
+        <p>The spread of generative AI has introduced new ways to complete tasks. Programmers may use it to suggest code, explain errors, and develop early ideas for applications. However, a fast answer is not necessarily a correct answer. A system may produce inaccurate information, a nonexistent reference, or code that does not work, while presenting the result in fluent and convincing language.</p>
+        <p>One important problem is known as an AI hallucination. Users may trust an answer because it sounds confident, without checking the evidence behind it. This research therefore examines the programmer’s responsibility to review and verify AI outputs, and methods that reduce reliance on inaccurate information.</p>
+        <h3>What Is Generative AI?</h3>
+        <p>Generative AI is an area of artificial intelligence concerned with creating new content based on patterns and relationships learned from training data. Examples include drafting text and reports, generating images, converting text to speech, producing video, and suggesting code. A technology used in this field is the Large Language Model (LLM), which processes language and generates text based on context and learned patterns.</p>
+        <p>A language model does not work in the same way as a human mind. Producing a grammatically correct sentence does not prove that its meaning is accurate. It is therefore important to distinguish fluent wording from factual accuracy, and content generation from evidence-based verification.</p>
+        <h3>Why the Technology Matters</h3>
+        <p>Generative AI can support education by explaining concepts and offering examples; software development by suggesting initial solutions and helping interpret errors; design by producing visual ideas; and research by organizing or summarizing text. Organizations may also use generative systems to draft content and support customer service. Effective use requires choosing an appropriate tool, understanding its limitations, and checking its output before publication or use.</p>
+      </div>
+    </section>
+
+    <section id="role">
+      <div class="section-heading"><span class="section-number">03</span><div><p class="eyebrow" data-ar="الفصل الثاني" data-en="CHAPTER TWO">الفصل الثاني</p><h2 data-ar="دور المبرمج في عصر GenAI" data-en="The Programmer’s Role in the GenAI Era">دور المبرمج في عصر GenAI</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <h3>كيف تغير عمل المبرمج؟</h3>
+        <p>كان المبرمج يعتمد بصورة أساسية على كتابة الأوامر بنفسه، والرجوع إلى الوثائق التعليمية، وتجربة الحلول حتى يصل إلى النتيجة المطلوبة. أما اليوم، فيمكن للأدوات التوليدية اقتراح أجزاء من الكود، وشرح بعض رسائل الخطأ، وتقديم بدائل لحل المشكلة. وهذا لا يلغي دور المبرمج، بل يجعل مهارات الفهم والتحليل والمراجعة أكثر أهمية.</p>
+        <p>إذا طلب المبرمج برنامجًا لحساب متوسط مجموعة من الأرقام، فقد يحصل على كود جاهز خلال وقت قصير. لكنه يحتاج إلى التأكد من صحة العملية الحسابية، والتعامل مع القائمة الفارغة، والتحقق من نوع البيانات، وتجربة حالات مختلفة. فالحصول على كود ليس هو نفسه الحصول على برنامج موثوق.</p>
+        <h3>المسؤوليات الأساسية</h3>
+        <ol>
+          <li><strong>فهم المشكلة:</strong> تحديد المطلوب والمدخلات والمخرجات والقيود قبل كتابة التعليمات للأداة.</li>
+          <li><strong>مراجعة الكود:</strong> قراءة الأوامر وفهم وظيفة كل جزء والتأكد من ملاءمته للمشروع.</li>
+          <li><strong>اختبار البرنامج:</strong> تشغيل الكود باستخدام بيانات طبيعية وحدّية وغير متوقعة.</li>
+          <li><strong>التحقق من المعلومات:</strong> الرجوع إلى الوثائق الرسمية والمصادر العلمية بدل قبول الادعاءات تلقائيًا.</li>
+          <li><strong>الأمان والخصوصية:</strong> تجنب مشاركة كلمات المرور والبيانات الشخصية أو الأسرار البرمجية مع خدمات غير معتمدة.</li>
+          <li><strong>المساءلة:</strong> مراجعة النتائج وتحمل مسؤولية القرار النهائي بدل إلقائها على الأداة.</li>
+        </ol>
+        <h3>الفوائد والحدود</h3>
+        <p>يمكن للأدوات التوليدية أن توفر وقتًا في إعداد المسودات، وتشرح المفاهيم، وتقترح أفكارًا، وتساعد على استكشاف الأخطاء. كما يمكن أن تكون مفيدة للمتعلمين عندما يطلبون شرحًا تدريجيًا بدل نسخ الحل مباشرة. وفي المقابل، قد تستخدم الأداة دالة غير موجودة، أو إصدارًا قديمًا من مكتبة، أو حلًا لا يناسب بنية المشروع. ولهذا يجب على المبرمج أن يتعلم أساسيات اللغة وأدوات الاختبار والبحث في الوثائق الرسمية.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <h3>How Has Programming Changed?</h3>
+        <p>Traditionally, programmers wrote instructions themselves, consulted technical documentation, and tested different solutions. Today, generative tools can suggest code, explain some error messages, and propose alternative approaches. This does not remove the programmer’s role. Instead, understanding, analysis, and review become even more important.</p>
+        <p>For example, a programmer may ask for code that calculates the average of a list of numbers and receive a draft quickly. The programmer must still check the calculation, handle an empty list, validate data types, and test different cases. Receiving code is not the same as receiving reliable software.</p>
+        <h3>Core Responsibilities</h3>
+        <ol>
+          <li><strong>Understand the problem:</strong> Define requirements, inputs, outputs, and constraints before prompting a tool.</li>
+          <li><strong>Review the code:</strong> Read the instructions, understand each part, and check whether it fits the project.</li>
+          <li><strong>Test the program:</strong> Run the code with normal, boundary, and unexpected data.</li>
+          <li><strong>Verify information:</strong> Consult official documentation and scientific sources rather than accepting claims automatically.</li>
+          <li><strong>Protect security and privacy:</strong> Do not share passwords, personal data, or private project secrets with unapproved services.</li>
+          <li><strong>Remain accountable:</strong> Review the result and take responsibility for the final decision.</li>
+        </ol>
+        <h3>Benefits and Limitations</h3>
+        <p>Generative tools can save time when drafting, explain concepts, suggest ideas, and help explore errors. They can support learners when used for step-by-step explanations rather than copying solutions. However, a tool may suggest a nonexistent function, an outdated library version, or an approach that does not fit the project. Programmers must therefore learn language fundamentals, testing methods, and how to consult official documentation.</p>
+      </div>
+    </section>
+
+    <section id="hallucination">
+      <div class="section-heading"><span class="section-number">04</span><div><p class="eyebrow" data-ar="الفصل الثالث" data-en="CHAPTER THREE">الفصل الثالث</p><h2 data-ar="هلوسة الذكاء الاصطناعي: المفهوم والأسباب والمخاطر" data-en="AI Hallucinations: Meaning, Causes, and Risks">هلوسة الذكاء الاصطناعي: المفهوم والأسباب والمخاطر</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <h3>ما المقصود بالهلوسة؟</h3>
+        <p>هلوسة الذكاء الاصطناعي هي إنتاج النظام محتوى غير صحيح أو غير مدعوم بالأدلة، وقد يقدمه بصياغة تبدو طبيعية وواثقة. وقد أشار ملف NIST الخاص بمخاطر الذكاء الاصطناعي التوليدي إلى مخاطر إنتاج معلومات خاطئة أو مضللة، واستخدم مصطلح (Confabulation) لوصف بعض صور هذا السلوك.</p>
+        <p>قد تظهر المشكلة في صورة تاريخ غير صحيح، أو تعريف علمي غير دقيق، أو مرجع بحثي غير موجود، أو رابط لا يقود إلى الوثيقة المذكورة، أو كود يحتوي على أخطاء. ويجب التمييز بين الإبداع المقصود—مثل طلب قصة خيالية—وبين تقديم معلومة واقعية مختلقة على أنها حقيقة.</p>
+        <h3>أسباب محتملة</h3>
+        <ul>
+          <li><strong>طبيعة التوليد:</strong> تنتج النماذج اللغوية النص اعتمادًا على الأنماط والسياق، ولا تضمن هذه العملية وحدها صحة كل ادعاء.</li>
+          <li><strong>نقص المعلومات:</strong> قد لا تتوفر للنموذج معلومات كافية عن سؤال متخصص أو حدث حديث.</li>
+          <li><strong>غموض الطلب:</strong> قد يفسر النظام سؤالًا يحتمل معاني متعددة بطريقة لا يقصدها المستخدم.</li>
+          <li><strong>حدود بيانات التدريب:</strong> قد تكون بعض البيانات ناقصة أو قديمة أو غير دقيقة.</li>
+          <li><strong>طلب تفاصيل غير متاحة:</strong> قد يدفع طلب أسماء وتواريخ ومراجع كثيرة النظام إلى إنتاج تفاصيل لا يملك أساسًا موثوقًا لها.</li>
+        </ul>
+        <h3>أمثلة توضيحية</h3>
+        <p><strong>المراجع العلمية:</strong> قد يعرض النظام عنوان دراسة ومؤلفين ومجلة، بينما لا يوجد هذا البحث في موقع المجلة. يجب البحث عن العنوان في موقع الناشر أو قاعدة بيانات علمية، والتحقق من المؤلف والسنة والمعرّف الرقمي إن وجد.</p>
+        <p><strong>المعلومات التاريخية:</strong> قد يخلط النظام بين تاريخين أو حدثين متشابهين. ينبغي مقارنة المعلومة بمصدر تاريخي موثوق وتحديد السياق.</p>
+        <p><strong>الأكواد البرمجية:</strong> قد يقترح النظام أمرًا غير مدعوم في إصدار اللغة أو المكتبة المستخدمة. ينبغي تشغيل الكود وفحص الوثائق الرسمية للإصدار الصحيح.</p>
+        <h3>الآثار والمخاطر</h3>
+        <p>قد تؤدي الهلوسة إلى نشر معلومات مضللة، وإهدار وقت المبرمج، وإضعاف جودة البرنامج، وتقليل ثقة المستخدمين. وفي التطبيقات الحساسة، قد يؤدي الاعتماد على نتيجة غير دقيقة إلى قرارات ضارة. لذلك يجب تقدير مستوى الخطر بحسب الاستخدام؛ فخطأ في مثال تدريبي بسيط يختلف عن خطأ في نظام يتعامل مع بيانات مهمة.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <h3>What Is an AI Hallucination?</h3>
+        <p>An AI hallucination occurs when a system generates content that is incorrect or unsupported by evidence, sometimes presenting it in natural and confident language. NIST’s Generative AI Profile discusses risks involving false or misleading information and uses the term “confabulation” for certain forms of this behavior.</p>
+        <p>The problem may appear as an incorrect date, an inaccurate definition, a nonexistent research paper, a link that does not lead to the cited document, or code containing errors. Intended creativity—such as writing a fictional story—should be distinguished from presenting an invented factual claim as true.</p>
+        <h3>Possible Causes</h3>
+        <ul>
+          <li><strong>Generation process:</strong> Language models produce text from learned patterns and context; this alone does not guarantee that every claim is true.</li>
+          <li><strong>Missing information:</strong> The model may not have sufficient information about a specialized question or a recent event.</li>
+          <li><strong>Ambiguous prompts:</strong> A request with several possible meanings may be interpreted differently from the user’s intention.</li>
+          <li><strong>Training-data limitations:</strong> Some training information may be incomplete, outdated, or inaccurate.</li>
+          <li><strong>Unsupported detail:</strong> Requests for many names, dates, and references may lead to details without a reliable basis.</li>
+        </ul>
+        <h3>Illustrative Examples</h3>
+        <p><strong>Research references:</strong> A system may provide a paper title, authors, and journal even though the paper cannot be found on the journal’s website. Search the publisher’s site or a scholarly database and verify the title, authors, year, and digital identifier where available.</p>
+        <p><strong>Historical information:</strong> A system may confuse two dates or similar events. Compare the claim with a reliable historical source and check the context.</p>
+        <p><strong>Programming code:</strong> A system may suggest a command that is not supported by the version of a language or library being used. Run the code and consult the official documentation for the correct version.</p>
+        <h3>Effects and Risks</h3>
+        <p>Hallucinations can spread misleading information, waste development time, reduce software quality, and weaken user trust. In sensitive applications, relying on an inaccurate output may lead to harmful decisions. Risk should therefore be assessed according to the intended use: an error in a simple learning example is different from an error in a system handling important data.</p>
+      </div>
+    </section>
+
+    <section id="verification">
+      <div class="section-heading"><span class="section-number">05</span><div><p class="eyebrow" data-ar="الفصل الرابع" data-en="CHAPTER FOUR">الفصل الرابع</p><h2 data-ar="طرق فحص المخرجات والتحقق منها" data-en="Methods for Checking and Verifying Outputs">طرق فحص المخرجات والتحقق منها</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <h3>لماذا نتحقق من المخرجات؟</h3>
+        <p>التحقق هو مراجعة منظمة للمعلومات أو الأكواد التي ينتجها النظام للتأكد من صحتها ودقتها وملاءمتها للغرض. ولا يكفي أن تبدو الإجابة مرتبة أو أن يعمل الكود في تجربة واحدة؛ بل يجب فحص الادعاءات والأدلة والنتائج العملية.</p>
+        <h3>خطوات التحقق من المعلومات</h3>
+        <ol>
+          <li><strong>تحديد الادعاءات:</strong> قسّم الإجابة إلى حقائق وأرقام وأسماء وتواريخ يمكن فحص كل منها على حدة.</li>
+          <li><strong>الرجوع إلى المصدر الأصلي:</strong> استخدم موقع الجهة التي أصدرت المعلومة، أو وثيقة رسمية، أو بحثًا منشورًا في مجلة علمية.</li>
+          <li><strong>فحص تاريخ النشر:</strong> تحقق من حداثة المصدر عندما تكون المعلومات قابلة للتغير، مثل إصدارات البرامج والسياسات التقنية.</li>
+          <li><strong>مقارنة مصادر مستقلة:</strong> استخدم أكثر من مصدر موثوق عند الحاجة، وانتبه إلى أن عدة مواقع قد تنقل عن المصدر نفسه.</li>
+          <li><strong>فحص السياق:</strong> تأكد من أن الاقتباس أو الرقم لم يُفصل عن الشروط والحدود التي ورد معها.</li>
+          <li><strong>توثيق النتيجة:</strong> احتفظ بعنوان المصدر وتاريخ الاطلاع والمعلومة التي يدعمها.</li>
+        </ol>
+        <h3>اختبار الأكواد البرمجية</h3>
+        <p>ينبغي تشغيل الكود في بيئة مناسبة قبل استخدامه في المشروع. يساعد اختبار الوحدات (Unit Testing) على فحص أجزاء صغيرة بصورة منفصلة، بينما يختبر اختبار التكامل (Integration Testing) تعاون المكونات معًا. كما تفيد مراجعة الكود (Code Review) في اكتشاف مشكلات الوضوح والتنظيم، ويساعد اختبار الحالات الحدّية على معرفة سلوك البرنامج عند المدخلات غير المعتادة. ويجب أيضًا فحص الأمان والأداء وفق طبيعة المشروع.</p>
+        <h3>الوثائق الرسمية والمراجعة البشرية</h3>
+        <p>الوثائق الرسمية للغات البرمجة والمكتبات هي المرجع الأفضل لمعرفة الأوامر المدعومة، وطريقة الاستخدام، والإصدارات، والتحذيرات. أما المراجعة البشرية فتساعد على الحكم على مدى توافق النتيجة مع احتياجات المستخدم والسياق. ويمكن استخدام أدوات آلية للمساعدة في الفحص، لكنها لا تضمن اكتشاف كل خطأ ولا تستبدل الاختبار والتحقق.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <h3>Why Verify Outputs?</h3>
+        <p>Verification is a structured review of information or code generated by a system to assess accuracy, reliability, and suitability for its purpose. A well-formatted answer or code that works once is not enough; claims, evidence, and practical results should all be examined.</p>
+        <h3>Steps for Verifying Information</h3>
+        <ol>
+          <li><strong>Identify claims:</strong> Break an answer into facts, figures, names, and dates that can be checked separately.</li>
+          <li><strong>Find the original source:</strong> Use the organization that issued the information, an official document, or a paper published in a scientific journal.</li>
+          <li><strong>Check publication dates:</strong> Confirm that a source is current when information may change, such as software versions and technical policies.</li>
+          <li><strong>Compare independent sources:</strong> Consult more than one reliable source when needed, while checking whether websites merely repeat the same original source.</li>
+          <li><strong>Check context:</strong> Make sure a quotation or figure has not been separated from its conditions or limitations.</li>
+          <li><strong>Record the result:</strong> Keep the source title, access date, and the claim it supports.</li>
+        </ol>
+        <h3>Testing Programming Code</h3>
+        <p>Code should be run in an appropriate environment before being used in a project. Unit testing checks small parts separately, while integration testing checks whether components work together. Code review can reveal clarity and organization problems, and boundary testing examines behavior with unusual inputs. Security and performance should also be checked according to the project’s purpose.</p>
+        <h3>Official Documentation and Human Review</h3>
+        <p>Official documentation for programming languages and libraries is the best reference for supported commands, usage, versions, and warnings. Human review helps determine whether a result fits the user’s needs and context. Automated tools can assist with checking, but they cannot guarantee that every error will be found and do not replace testing or verification.</p>
+      </div>
+    </section>
+
+    <section id="case-study">
+      <div class="section-heading"><span class="section-number">06</span><div><p class="eyebrow" data-ar="الفصل الخامس" data-en="CHAPTER FIVE">الفصل الخامس</p><h2 data-ar="مثال تطبيقي: إنشاء صفحة تسجيل دخول" data-en="Case Study: Building a Login Page">مثال تطبيقي: إنشاء صفحة تسجيل دخول</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <p>لنفترض أن مبرمجًا طلب من أداة توليدية إنشاء صفحة تسجيل دخول لموقع إلكتروني. قد تنتج الأداة واجهة تحتوي على حقل لاسم المستخدم وحقل لكلمة المرور وزر للدخول. لكن المظهر الجيد لا يثبت أن الوظائف صحيحة أو أن البيانات محمية.</p>
+        <p>يبدأ المبرمج بمراجعة الكود وفهم وظيفة عناصر الصفحة، ثم يشغله في بيئة اختبار. يجرب ترك الحقول فارغة، وإدخال بيانات غير صحيحة، والتأكد من ظهور رسائل واضحة. كما يراجع طريقة إرسال البيانات إلى الخادم، ويتأكد من استخدام أساليب مناسبة لحماية كلمات المرور والاتصال. بعد ذلك يفحص الكود بحثًا عن أخطاء، ويجرب الصفحة على أحجام شاشات مختلفة، ثم يعيد الاختبار بعد كل تعديل.</p>
+        <p>يوضح المثال أن نجاح الصفحة بصريًا لا يعني اكتمالها. فهناك متطلبات وظيفية وأمنية وتجربة مستخدم يجب فحصها. كما يوضح أن الذكاء الاصطناعي قد يوفر مسودة أولية، لكن مسؤولية تحويلها إلى جزء موثوق من البرنامج تقع على فريق التطوير.</p>
+        <h3>جدول مبسط للتحقق</h3>
+        <table><thead><tr><th>المخرج</th><th>طريقة الفحص</th><th>النتيجة المطلوبة</th></tr></thead><tbody>
+          <tr><td>معلومة علمية</td><td>مراجعة البحث أو الجهة الأصلية</td><td>ادعاء تدعمه أدلة</td></tr>
+          <tr><td>تاريخ أو رقم</td><td>المقارنة بمصدر رسمي</td><td>بيانات صحيحة وفي سياقها</td></tr>
+          <tr><td>كود برمجي</td><td>التشغيل والاختبار ومراجعة الوثائق</td><td>تنفيذ الوظيفة المطلوبة بأمان</td></tr>
+          <tr><td>مرجع علمي</td><td>البحث في موقع الناشر</td><td>مرجع موجود وبياناته صحيحة</td></tr>
+          <tr><td>رابط إلكتروني</td><td>فتح الرابط وفحص الجهة</td><td>الوصول إلى المصدر المقصود</td></tr>
+        </tbody></table>
+        <h3>هل يمكن اكتشاف الهلوسة تقنيًا؟</h3>
+        <p>يدرس الباحثون أساليب لتقدير عدم اليقين واكتشاف بعض الإجابات غير الموثوقة. ومن الأمثلة بحث منشور في مجلة Nature عام 2024 بعنوان “Detecting hallucinations in large language models using semantic entropy”. يناقش البحث استخدام الانتروبيا الدلالية، وهي فكرة تقارن اختلاف المعاني بين إجابات متعددة، بدل الاكتفاء بمقارنة الكلمات. قد يشير الاختلاف الكبير في المعنى إلى عدم يقين يستحق المراجعة. لكن هذه الأساليب لا تقدم ضمانًا كاملًا لصحة كل إجابة، ولذلك يجب الجمع بينها وبين فحص المصادر والاختبار البشري.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <p>Imagine that a programmer asks a generative tool to create a login page for a website. The tool may produce an interface with a username field, a password field, and a sign-in button. A good appearance, however, does not prove that the functions work correctly or that user data is protected.</p>
+        <p>The programmer first reviews the code and understands the purpose of each element, then runs it in a test environment. They try empty fields and incorrect details and check whether clear messages appear. They also review how information is sent to the server and whether appropriate methods are used to protect passwords and communication. Next, they inspect the code for errors, test the page on different screen sizes, and repeat the tests after each change.</p>
+        <p>This example shows that a visually successful page is not necessarily complete. Functional requirements, security, and user experience must also be checked. AI may provide an initial draft, but the development team remains responsible for turning it into a reliable part of the software.</p>
+        <h3>Verification Table</h3>
+        <table><thead><tr><th>Output</th><th>Checking Method</th><th>Expected Result</th></tr></thead><tbody>
+          <tr><td>Scientific claim</td><td>Review the original study or organization</td><td>A claim supported by evidence</td></tr>
+          <tr><td>Date or number</td><td>Compare with an official source</td><td>Accurate data in context</td></tr>
+          <tr><td>Code</td><td>Run tests and consult documentation</td><td>Required function works safely</td></tr>
+          <tr><td>Research reference</td><td>Search the publisher’s website</td><td>Existing reference with correct details</td></tr>
+          <tr><td>Web link</td><td>Open it and check the organization</td><td>The intended source is reached</td></tr>
+        </tbody></table>
+        <h3>Can Hallucinations Be Detected Technically?</h3>
+        <p>Researchers are studying methods to estimate uncertainty and identify some unreliable answers. One example is a 2024 paper in Nature titled “Detecting hallucinations in large language models using semantic entropy”. It discusses semantic entropy, an approach that compares differences in meaning across multiple answers rather than comparing words alone. A large difference in meaning may indicate uncertainty that deserves review. These methods do not guarantee that every answer is correct, so they should be combined with source checking and human testing.</p>
+      </div>
+    </section>
+
+    <section id="ethics">
+      <div class="section-heading"><span class="section-number">07</span><div><p class="eyebrow" data-ar="الفصل السادس" data-en="CHAPTER SIX">الفصل السادس</p><h2 data-ar="الاستخدام المسؤول والأخلاقي" data-en="Responsible and Ethical Use">الاستخدام المسؤول والأخلاقي</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <p>لا تقتصر مسؤولية المبرمج على التأكد من أن البرنامج يعمل؛ بل تشمل التفكير في تأثير النظام على المستخدمين والمجتمع. ومن المبادئ المهمة الشفافية، والخصوصية، والأمان، والعدالة، والمساءلة، والإشراف البشري.</p>
+        <ul>
+          <li><strong>الشفافية:</strong> توضيح استخدام الذكاء الاصطناعي عندما يكون ذلك مهمًا لفهم كيفية إعداد المحتوى أو اتخاذ القرار.</li>
+          <li><strong>الخصوصية:</strong> عدم إدخال بيانات شخصية أو سرية في خدمات لا تسمح سياساتها باستخدامها بأمان.</li>
+          <li><strong>الأمان:</strong> فحص التطبيق لحماية المستخدمين والبيانات من المخاطر المتوقعة.</li>
+          <li><strong>العدالة:</strong> الانتباه إلى التحيزات المحتملة في البيانات أو النتائج، وعدم افتراض أن النظام محايد دائمًا.</li>
+          <li><strong>المساءلة:</strong> تحديد من يراجع النتائج ويتخذ القرار ويتعامل مع الأخطاء.</li>
+          <li><strong>الإشراف البشري:</strong> إبقاء المراجعة البشرية مناسبة، خصوصًا في الاستخدامات الحساسة أو المؤثرة.</li>
+        </ul>
+        <p>تؤكد إرشادات UNESCO المتعلقة بالذكاء الاصطناعي التوليدي في التعليم والبحث أهمية النهج المتمحور حول الإنسان، وحماية البيانات، وتقييم ملاءمة الأدوات. كما توفر الإرشادات الوطنية المصرية للذكاء الاصطناعي التوليدي إطارًا محليًا للتفكير في الاستخدام الموثوق والمسؤول وإدارة المخاطر. وينبغي الرجوع إلى الوثائق نفسها لمعرفة تفاصيل التوصيات وحدود تطبيقها.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <p>A programmer’s responsibility is not limited to making software run. It also includes considering the system’s effects on users and society. Important principles include transparency, privacy, security, fairness, accountability, and human oversight.</p>
+        <ul>
+          <li><strong>Transparency:</strong> Explain the use of AI when it matters to understanding how content was prepared or a decision was made.</li>
+          <li><strong>Privacy:</strong> Do not enter personal or confidential data into services whose policies do not permit safe handling.</li>
+          <li><strong>Security:</strong> Review the application to protect users and data from foreseeable risks.</li>
+          <li><strong>Fairness:</strong> Watch for possible bias in data or outputs; do not assume that a system is always neutral.</li>
+          <li><strong>Accountability:</strong> Identify who reviews outputs, makes decisions, and handles errors.</li>
+          <li><strong>Human oversight:</strong> Keep appropriate human review, especially for sensitive or high-impact uses.</li>
+        </ul>
+        <p>UNESCO’s guidance on generative AI in education and research emphasizes a human-centered approach, data protection, and assessment of tool suitability. Egypt’s national generative AI guidelines provide a local framework for considering trustworthy and responsible use and risk management. The original documents should be consulted for the full details and limits of their recommendations.</p>
+      </div>
+    </section>
+
+    <section id="conclusion">
+      <div class="section-heading"><span class="section-number">08</span><div><p class="eyebrow" data-ar="الفصل السابع" data-en="CHAPTER SEVEN">الفصل السابع</p><h2 data-ar="مستقبل المبرمج والنتائج والخاتمة" data-en="The Programmer’s Future, Findings, and Conclusion">مستقبل المبرمج والنتائج والخاتمة</h2></div></div>
+      <div class="lang-content" data-lang="ar">
+        <h3>المهارات المطلوبة</h3>
+        <p>يحتاج المبرمج في عصر الذكاء الاصطناعي إلى أساس قوي في لغات البرمجة، وفهم هياكل البيانات، وتحليل المشكلات، واختبار البرامج، وأمن المعلومات. كما يحتاج إلى التفكير النقدي والقدرة على تقييم الأدلة، والبحث في الوثائق الرسمية، والتعلم المستمر. وتساعد مهارات التواصل والعمل الجماعي على مراجعة الحلول وتوضيح المخاطر والاتفاق على متطلبات المشروع.</p>
+        <h3>أهم النتائج</h3>
+        <ol>
+          <li>الذكاء الاصطناعي التوليدي أداة يمكن أن تساعد في مهام البرمجة والتعلم.</li>
+          <li>قد تنتج النماذج معلومات أو أكوادًا غير صحيحة، حتى عندما تبدو الإجابة مقنعة.</li>
+          <li>الرجوع إلى المصادر الأصلية والوثائق الرسمية أساس مهم للتحقق.</li>
+          <li>اختبار الأكواد ومراجعتها ضروريان قبل استخدامها في مشروع حقيقي.</li>
+          <li>حماية الخصوصية والأمان والشفافية عناصر أساسية للاستخدام المسؤول.</li>
+          <li>يظل الإنسان مسؤولًا عن تقييم النتائج والقرارات النهائية.</li>
+        </ol>
+        <h3>التوصيات</h3>
+        <ul>
+          <li>استخدام الذكاء الاصطناعي للمساعدة على التعلم لا لاستبدال الفهم.</li>
+          <li>عدم نشر المعلومات قبل التحقق من مصادرها.</li>
+          <li>اختبار الأكواد في بيئة مناسبة ومراجعة الوثائق المرتبطة بها.</li>
+          <li>عدم مشاركة البيانات الحساسة مع أدوات غير معتمدة.</li>
+          <li>تنمية مهارات التفكير النقدي وحل المشكلات والتعلم المستمر.</li>
+        </ul>
+        <h3>الخاتمة</h3>
+        <p>يتضح أن الذكاء الاصطناعي التوليدي يفتح فرصًا جديدة في البرمجة والتعليم والبحث، لكنه لا يخلو من الأخطاء ومشكلة الهلوسة. لذلك لا ينبغي الحكم على المخرجات من شكلها أو أسلوبها فقط، بل يجب فحص الأدلة واختبار الأكواد ومراجعة السياق. ويظل المبرمج عنصرًا أساسيًا في تحديد الهدف، واختيار الحل، وحماية البيانات، وتقييم الجودة، وتحمل مسؤولية النتائج. فالمبرمج الناجح ليس من يستخدم الأدوات الحديثة فحسب، بل من يعرف حدودها ويستفيد منها بوعي ومسؤولية.</p>
+      </div>
+      <div class="lang-content" data-lang="en" hidden>
+        <h3>Skills for the Future</h3>
+        <p>Programmers in the AI era need a strong foundation in programming languages, data structures, problem analysis, software testing, and information security. They also need critical thinking, the ability to assess evidence, skill in consulting official documentation, and a commitment to continuous learning. Communication and teamwork help developers review solutions, explain risks, and agree on project requirements.</p>
+        <h3>Main Findings</h3>
+        <ol>
+          <li>Generative AI can assist with programming and learning tasks.</li>
+          <li>Models may produce inaccurate information or code even when an answer sounds convincing.</li>
+          <li>Original sources and official documentation are essential for verification.</li>
+          <li>Code testing and review are necessary before use in a real project.</li>
+          <li>Privacy, security, and transparency are key parts of responsible use.</li>
+          <li>People remain responsible for evaluating outputs and making final decisions.</li>
+        </ol>
+        <h3>Recommendations</h3>
+        <ul>
+          <li>Use AI to support learning, not to replace understanding.</li>
+          <li>Do not publish information before checking its sources.</li>
+          <li>Test code in an appropriate environment and consult relevant documentation.</li>
+          <li>Do not share sensitive data with unapproved tools.</li>
+          <li>Develop critical thinking, problem-solving, and lifelong-learning skills.</li>
+        </ul>
+        <h3>Conclusion</h3>
+        <p>Generative AI creates new opportunities in programming, education, and research, but it is not free from errors and hallucinations. Outputs should not be judged by appearance or style alone: evidence must be checked, code must be tested, and context must be reviewed. Programmers remain essential in defining goals, choosing solutions, protecting data, assessing quality, and taking responsibility for results. A successful programmer is not simply someone who uses modern tools, but someone who understands their limits and uses them thoughtfully and responsibly.</p>
+      </div>
+    </section>
+
+    <section id="references" class="references-section">
+      <div class="section-heading"><span class="section-number">09</span><div><p class="eyebrow" data-ar="المراجع" data-en="REFERENCES">المراجع</p><h2 data-ar="المصادر والمراجع الأصلية" data-en="Original Sources and References">المصادر والمراجع الأصلية</h2></div></div>
+      <p class="references-intro" data-ar="اعتمد البحث على وثائق رسمية وأبحاث علمية. اضغط على زر كل مرجع لفتح المصدر الأصلي والتحقق من بياناته." data-en="This research uses official documents and scientific papers. Select a reference button to open the original source and verify its details.">اعتمد البحث على وثائق رسمية وأبحاث علمية. اضغط على زر كل مرجع لفتح المصدر الأصلي والتحقق من بياناته.</p>
+      <article class="reference-card">
+        <span class="ref-type" data-ar="جهة حكومية أمريكية" data-en="U.S. Government Agency">جهة حكومية أمريكية</span>
+        <h3>NIST – National Institute of Standards and Technology</h3>
+        <p data-ar="Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1), 2024." data-en="Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1), 2024.">Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1), 2024.</p>
+        <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence" target="_blank" rel="noopener" data-ar="فتح صفحة التقرير الرسمي ↗" data-en="Open Official Report ↗">فتح صفحة التقرير الرسمي ↗</a>
+      </article>
+      <article class="reference-card">
+        <span class="ref-type" data-ar="منظمة دولية" data-en="International Organization">منظمة دولية</span>
+        <h3>UNESCO – United Nations Educational, Scientific and Cultural Organization</h3>
+        <p data-ar="Guidance for Generative AI in Education and Research, 2023." data-en="Guidance for Generative AI in Education and Research, 2023.">Guidance for Generative AI in Education and Research, 2023.</p>
+        <a href="https://www.unesco.org/en/articles/guidance-generative-ai-education-and-research" target="_blank" rel="noopener" data-ar="فتح دليل UNESCO ↗" data-en="Open UNESCO Guidance ↗">فتح دليل UNESCO ↗</a>
+      </article>
+      <article class="reference-card">
+        <span class="ref-type" data-ar="مجلة علمية محكّمة" data-en="Peer-reviewed Scientific Journal">مجلة علمية محكّمة</span>
+        <h3>Nature</h3>
+        <p>Farquhar, S. et al. “Detecting hallucinations in large language models using semantic entropy.” Nature 630, 625–630 (2024).</p>
+        <a href="https://www.nature.com/articles/s41586-024-07421-0" target="_blank" rel="noopener" data-ar="قراءة البحث العلمي ↗" data-en="Read the Research Paper ↗">قراءة البحث العلمي ↗</a>
+      </article>
+      <article class="reference-card">
+        <span class="ref-type" data-ar="وثيقة وطنية مصرية" data-en="Egyptian National Guideline">وثيقة وطنية مصرية</span>
+        <h3 data-ar="المجلس الوطني للذكاء الاصطناعي – مصر" data-en="National Council for Artificial Intelligence – Egypt">المجلس الوطني للذكاء الاصطناعي – مصر</h3>
+        <p>Egypt’s National Generative AI Guidelines.</p>
+        <a href="https://ai.gov.eg/SynchedFiles/ar/Resources/EGYPT%20National%20Guidlines%20for%20Generative%20AI.pdf" target="_blank" rel="noopener" data-ar="فتح الوثيقة المصرية ↗" data-en="Open Egyptian Guideline ↗">فتح الوثيقة المصرية ↗</a>
+      </article>
+      <div class="notice" data-ar="ملاحظة توثيقية: استخدم المراجع لدعم الأفكار العلمية، وتأكد عند التسليم من مطابقة بيانات الاقتباس والطبعة والتاريخ لما يظهر في الوثيقة الأصلية." data-en="Citation note: These references support the research. Before submission, confirm citation details, edition, and dates against the original documents.">ملاحظة توثيقية: استخدم المراجع لدعم الأفكار العلمية، وتأكد عند التسليم من مطابقة بيانات الاقتباس والطبعة والتاريخ لما يظهر في الوثيقة الأصلية.</div>
+    </section>
+
+    <div class="actions">
+      <button class="primary-btn" id="printButton" type="button" data-ar="طباعة البحث / حفظ PDF" data-en="Print Research / Save as PDF">طباعة البحث / حفظ PDF</button>
+      <button class="secondary-btn" id="topButton" type="button" data-ar="العودة للأعلى ↑" data-en="Back to Top ↑">العودة للأعلى ↑</button>
+    </div>
+  </main>
+
+  <footer>
+    <p data-ar="إعداد الطالب: أحمد محمد بركات أحمد" data-en="Prepared by: Ahmed Mohamed Barakat Ahmed">إعداد الطالب: أحمد محمد بركات أحمد</p>
+    <p data-ar="الصف الثاني الثانوي – نظام البكالوريا | مادة البرمجة" data-en="Second Year of Secondary School – Baccalaureate System | Programming">الصف الثاني الثانوي – نظام البكالوريا | مادة البرمجة</p>
+    <small>© <span id="year"></span> <span data-ar="بحث تعليمي" data-en="Educational Research">بحث تعليمي</span></small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
